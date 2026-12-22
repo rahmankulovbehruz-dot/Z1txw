@@ -11,9 +11,9 @@ Backend-разработчик (Go / Python) с фокусом на надёжн
 ### 🛠 Стек технологий
 
 * **Языки:** Go, Python, SQL
-* **Backend и API:** net/http, Django, FastAPI, REST API, JWT, Idempotency
-* **Базы данных:** PostgreSQL (транзакции, блокировки, индексы, триггеры), SQLite
-* **Тестирование и инструменты:** pytest, asyncio, httpx, Git, Linux
+* **Backend и API:** net/http, Django, FastAPI, REST API, JWT, Aiogram
+* **Базы данных:** PostgreSQL, SQLite
+* **Тестирование и инструменты:** pytest, asyncio, httpx, Git, Linux, Playwright
 
 ---
 
